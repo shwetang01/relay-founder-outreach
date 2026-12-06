@@ -1,0 +1,347 @@
+body {
+  background: #f4f5fc;
+  color: #222543;
+}
+aside {
+  background: linear-gradient(160deg, #211d50, #141731);
+}
+.active,
+aside button:hover {
+  background: #403c76;
+}
+.home svg,
+.brand svg,
+.active svg {
+  color: #83ead3;
+}
+h1,
+h2 {
+  color: #242149;
+}
+.primary,
+.bar .filters .chosen,
+button.chosen[aria-pressed="true"],
+.upload label {
+  background: #5041b6;
+}
+.primary:hover {
+  background: #35278c;
+}
+button.row:hover,
+.head {
+  background: #eeedfc;
+}
+.studioLink {
+  font-size: 13px;
+  color: #94f2dc;
+  margin: 12px 0;
+}
+body:has(.welcome) {
+  background:
+    radial-gradient(ellipse at 85% 25%, #413781, transparent 52%), #12132f;
+  color: white;
+}
+.welcome h1,
+.welcome h2,
+.welcome h3 {
+  color: white;
+}
+.welcome p {
+  color: #d3d6ed;
+}
+.pitch h1 span,
+.pitch small,
+.steps svg {
+  color: #83ead3;
+}
+.welcome .primary {
+  background: #93f4d8;
+  color: #181638;
+}
+.welcome button:not(.primary):hover {
+  background: #454078;
+}
+.welcome .sampleCard,
+.welcome .steps > div {
+  background: #ffffff0d;
+  border-color: #ffffff29;
+}
+.sampleCard > svg {
+  color: #96e8d4;
+}
+.welcome .sampleCard {
+  transform: rotate(-2deg);
+  box-shadow: 12px 15px #17163550;
+}
+.studio {
+  width: min(1080px, 94vw);
+  background: #f6f6fe;
+  color: #222543;
+}
+.studio > .line {
+  margin: 14px 0;
+}
+.studio input,
+.studio select {
+  margin: 10px 0;
+}
+.lab {
+  border: 1px solid #cccbe5;
+  border-radius: 12px;
+  padding: 14px;
+  margin: 14px 0;
+}
+.lab summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.lab a,
+.lab label {
+  margin: 10px 0;
+}
+.lab textarea,
+.studio textarea {
+  height: 92px;
+}
+.board,
+.month {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(180px, 1fr));
+  overflow: auto;
+  gap: 8px;
+}
+.month {
+  grid-template-columns: repeat(7, minmax(95px, 1fr));
+}
+.board > div,
+.month > div {
+  padding: 10px;
+  background: #e9e9f7;
+  min-height: 100px;
+  border-radius: 10px;
+}
+.board article {
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: grab;
+  margin-bottom: 10px;
+}
+.night:not(:has(.welcome)),
+.night
+  :is(
+    dialog,
+    section,
+    main form,
+    input,
+    textarea,
+    select,
+    .metrics > div,
+    .due,
+    .bar div,
+    .board article,
+    .steps > div,
+    .top button,
+    .actions button:first-child
+  ) {
+  background: #191936;
+  color: #eeefff;
+}
+.night
+  :is(
+    h1,
+    h2,
+    h3,
+    p,
+    small,
+    header,
+    .top,
+    .head,
+    .row small,
+    a,
+    .metrics b,
+    .bar button,
+    .safety,
+    .bar input
+  ) {
+  color: #cbd2ff;
+}
+.night
+  :is(
+    .head,
+    .planner,
+    .preview,
+    .contact,
+    .upload,
+    .board > div,
+    .month > div,
+    button:hover,
+    .breakdown
+  ) {
+  background: #32325a;
+  color: white;
+}
+.night .breakdown * {
+  color: #adf9de;
+}
+.welcomeTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.welcomeTop button {
+  color: #e6e8ff;
+  border: 1px solid #ffffff2b;
+  background: #ffffff0a;
+}
+.demoNote {
+  font-size: 13px;
+  color: #9eead8 !important;
+  margin-top: 12px;
+}
+.authBox {
+  margin-top: 18px;
+  padding: 20px;
+  border-radius: 14px;
+  background: #ffffff10;
+  border: 1px solid #ffffff2c;
+  max-width: 440px;
+}
+.authBox h3 {
+  margin: 0 0 14px;
+  color: white;
+}
+.authBox label {
+  color: #e2e5ff;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+.authBox input {
+  background: #141633;
+  border-color: #3f3d7a;
+  color: white;
+}
+.accountRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-top: 1px solid #365256;
+}
+.accountRow .account {
+  border-top: 0;
+  margin-bottom: 0;
+  flex: 1;
+  min-width: 0;
+}
+.logoutBtn {
+  color: #cededc;
+  padding: 12px 10px;
+  flex-shrink: 0;
+}
+.topActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.mobileSignOut {
+  display: none;
+}
+.inboxBox summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.inboxList {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0;
+}
+.inboxList button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  background: #f3f5fd;
+  border: 1px solid #d9dcf3;
+  flex-wrap: wrap;
+}
+.inboxList button.chosen {
+  background: #5041b6;
+  color: white;
+}
+.inboxList small {
+  opacity: 0.85;
+  font-weight: 400;
+}
+.inboxSender {
+  font-weight: 700;
+  color: inherit;
+}
+.aiBar {
+  margin-top: 8px;
+}
+.aiBadge {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 12px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: #e9f5ef;
+  color: #14594e;
+  font-weight: 600;
+}
+.night .inboxList button {
+  background: #232347;
+  border-color: #3d3c72;
+  color: #eef0ff;
+}
+.night .inboxList button.chosen {
+  background: #5041b6;
+  color: white;
+}
+.night .aiBadge {
+  background: #27444b;
+  color: #93f4d8;
+}
+.night .inboxBox summary {
+  color: #e0e3ff;
+}
+@media (max-width: 900px) {
+  aside {
+    flex-wrap: wrap;
+  }
+  .studioLink {
+    margin: 0;
+    padding: 7px;
+  }
+  .studio {
+    padding: 15px;
+  }
+  .accountRow {
+    display: none;
+  }
+  .mobileSignOut {
+    display: inline-flex;
+  }
+}
+@media (max-width: 680px) {
+  .top > span {
+    display: none;
+  }
+  .top:before {
+    content: "RELAY";
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-right: auto;
+  }
+  .welcomeTop {
+    gap: 8px;
+  }
+}
