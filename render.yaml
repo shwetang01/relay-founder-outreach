@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: relay-founder-outreach
+    runtime: node
+    plan: free
+    branch: main
+    autoDeploy: true
+    healthCheckPath: /api/health
+    buildCommand: NODE_LLAMA_CPP_SKIP_DOWNLOAD=true npm ci --ignore-scripts && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PUBLIC_MODE
+        value: "true"
+      - key: TRUST_PROXY
+        value: "true"
+      - key: DISABLE_LOCAL_LLM
+        value: "true"
+      - key: MONGODB_DB
+        value: relay
+      - key: MONGODB_URI
+        sync: false
