@@ -106,6 +106,8 @@ import {
 import { RelayStore } from "./db";
 import { coachFallback } from "./intelligence";
 import { mkdtemp, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 
 test("password hashing uses scrypt salts and verifies accurately", async () => {
   const h1 = await hashPassword("correct-horse-battery");
@@ -130,7 +132,7 @@ test("auth validators enforce format and bounds", () => {
 });
 
 test("store isolates workspaces and prevents duplicate job inbox delivery", async () => {
-  const dir = await mkdtemp(".local/unit-");
+  const dir = await mkdtemp(join(tmpdir(), "relay-unit-"));
   const store = new RelayStore();
   try {
     await store.init({ dbName: "test", folder: dir });
