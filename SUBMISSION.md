@@ -1,8 +1,8 @@
 # Proofr Founding Full-Stack Internship — Submission Summary
 
 ## Links
-- **Live Application:** *(Pending final deployment — will be updated immediately after deploy)*
-- **GitHub Repository:** *(Pending push — `relay-founder-outreach`)*
+- **Live Application:** *(Deployment in progress — will be updated immediately after Render deploy)*
+- **GitHub Repository:** https://github.com/shwetang01/relay-founder-outreach
 
 ---
 

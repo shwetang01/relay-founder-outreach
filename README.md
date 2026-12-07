@@ -142,7 +142,7 @@ Each founder is scored from `0` to `100` (`rank()` in `data.ts`):
 
 ### Steps
 ```bash
-git clone https://github.com/<your-username>/relay-founder-outreach.git
+git clone https://github.com/shwetang01/relay-founder-outreach.git
 cd relay-founder-outreach
 npm ci
 ```
