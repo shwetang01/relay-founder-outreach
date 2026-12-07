@@ -2,7 +2,7 @@
 
 **AI-powered founder discovery and personalized career outreach platform for Indian startups**, built with React, TypeScript, Node.js, Express, MongoDB, and open-source AI.
 
-- **Live Demo:** *(Deployment in progress — URL will be updated here once deployed)*
+- **Live Demo:** https://relay-founder-outreach.onrender.com
 - **CI Status:** Automated TypeScript check, unit tests, integration tests, production build, and secret scanning via GitHub Actions (`.github/workflows/ci.yml`).
 
 ---
